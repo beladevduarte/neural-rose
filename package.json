@@ -1,0 +1,13 @@
+{
+  "name": "neural-rose",
+  "version": "2.0.0",
+  "description": "Protótipo de análise de risco de fornecedores, com score explicável e dados fictícios",
+  "private": true,
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node ferramentas/servidor.js",
+    "test": "node --test \"testes/*.test.js\""
+  }
+}
